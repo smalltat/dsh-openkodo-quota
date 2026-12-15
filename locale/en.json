@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "OpenKodo quota",
+    "description": "Shows OpenKodo remaining plan credits and the 5-hour, weekly and monthly usage windows in the sidebar footer; click the compact card to open the full per-API-key quota panel. It reads OPENKODO_API_KEY from the DSH credential store, and more keys can be added from the panel. Keys stay in the local credential store and are never returned to the page. On each start it also refreshes the OpenKodo chat model list in the DSH pi-ai provider row; the panel footer has a manual Sync models button. OpenKodo's usage API reports account-level quotas, so keys from the same account show the same numbers. An optional Console usage section can read a signed-in console session Cookie (stored in the DSH credential store, never returned to the page) to show personal per-API-key spend from the usage export and a Team's shared pool and per-API-key spend. Read-only for quota and billing: it never creates keys, changes plans, or spends credits."
+  }
+}

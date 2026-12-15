@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="OpenKodo quota gauge">
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#111417"/>
+  <circle cx="64" cy="64" r="34" fill="none" stroke="#2b3138" stroke-width="10"/>
+  <path d="M64 30A34 34 0 0 1 94 80" fill="none" stroke="#3dd68c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M64 64L82 50" stroke="#f4f1ea" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="6" fill="#f4f1ea"/>
+  <circle cx="94" cy="37" r="7" fill="#ff6a3d"/>
+</svg>
