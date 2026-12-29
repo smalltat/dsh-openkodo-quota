@@ -29,11 +29,11 @@ OpenKodo scopes quota to an account or a Team, not to an individual API key.
 
 ## Install
 
-1. Open the [latest release](https://github.com/smalltat/dsh-openkodo-quota/releases/latest) and download `dsh-openkodo-quota-1.1.0.tgz`.
+1. Open the [latest release](https://github.com/smalltat/dsh-openkodo-quota/releases/latest) and download `dsh-openkodo-quota-1.2.0.tgz`.
 2. Install that tarball from DSH's **Plugins** page and enable it. (The DSH plugin manager you normally use can also install a local tarball.)
 3. If `OPENKODO_API_KEY` exists in the DSH credential store, the sidebar card appears immediately. Otherwise open it and use **Manage keys** to add one.
 
-Tested with DSH 0.3.0-rc.2 on Windows. Tests require Node.js 20 or later; the plugin itself has no runtime dependencies.
+Tested with DSH 0.4.0-alpha.1 on Windows. Tests require Node.js 20 or later; the plugin itself has no runtime dependencies.
 
 ## Using the panel
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-12-25
+
+### Changed
+
+- Updated `engines.dsh` to `^0.4.0-alpha.1` so DSH 0.4.0-alpha.1 loads the plugin again. The previous `^0.3.0-rc.2` range excluded 0.4.x, and DSH refused the bundle as incompatible.
+- Re-verified the Host routes, credential-backed key storage, configuration editor model sync and sidebar slot against DSH 0.4.0-alpha.1.
+
 ## 1.1.0 — 2026-12-15
 
 ### Added
@@ -25,3 +32,4 @@
 - Normalizer, model catalog and console route tests.
 
 [1.1.0]: https://github.com/smalltat/dsh-openkodo-quota/releases/tag/v1.1.0
+[1.2.0]: https://github.com/smalltat/dsh-openkodo-quota/releases/tag/v1.2.0

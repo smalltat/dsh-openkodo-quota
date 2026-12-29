@@ -29,11 +29,11 @@ OpenKodo 的额度属于账号或 Team，不属于单把 API Key。
 
 ## 安装
 
-1. 打开 [最新 Release](https://github.com/smalltat/dsh-openkodo-quota/releases/latest)，下载 `dsh-openkodo-quota-1.1.0.tgz`。
+1. 打开 [最新 Release](https://github.com/smalltat/dsh-openkodo-quota/releases/latest)，下载 `dsh-openkodo-quota-1.2.0.tgz`。
 2. 在 DSH 的 **Plugins** 页面安装该 tarball 并启用（也可以使用你手头的 DSH 插件管理器从本地 tarball 安装）。
 3. DSH 凭据库里如果有 `OPENKODO_API_KEY`，侧边栏卡会直接出现；没有的话，点开卡片后使用 **管理密钥** 添加。
 
-在 DSH 0.3.0-rc.2（Windows）上验证过。测试需要 Node.js 20 或以上；插件运行时没有额外依赖。
+在 DSH 0.4.0-alpha.1（Windows）上验证过。测试需要 Node.js 20 或以上；插件运行时没有额外依赖。
 
 ## 使用
 
